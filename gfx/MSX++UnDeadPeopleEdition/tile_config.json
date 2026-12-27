@@ -39071,6 +39071,35 @@
       "tiles": [  ]
     },
     {
+      "file": "monsters_06_normal.png",
+      "tiles": [
+        { "id": "mon_feral_human_bio", "fg": [ { "weight": 1, "sprite": 22582 }, { "weight": 1, "sprite": 22602 }, { "weight": 1, "sprite": 22603 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_bio2", "fg": [ { "weight": 1, "sprite": 22583 }, { "weight": 1, "sprite": 22604 }, { "weight": 1, "sprite": 22605 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_clair", "fg": [ { "weight": 1, "sprite": 22584 }, { "weight": 1, "sprite": 22606 }, { "weight": 1, "sprite": 22607 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_teep", "fg": [ { "weight": 1, "sprite": 22585 }, { "weight": 1, "sprite": 22608 }, { "weight": 1, "sprite": 22609 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_telekin2", "fg": [ { "weight": 1, "sprite": 22586 }, { "weight": 1, "sprite": 22610 }, { "weight": 1, "sprite": 22611 } ], "rotates": false },
+        { "id": "mon_feral_human_vita2", "fg": [ { "weight": 1, "sprite": 22587 }, { "weight": 1, "sprite": 22612 }, { "weight": 1, "sprite": 22613 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_gartersnake_baby", "fg": 22588, "rotates": false },
+        { "id": "mon_rattlesnake_s", "fg": 22589, "rotates": false },
+        { "id": "mon_rattlesnake_big_s", "fg": 22590, "rotates": false },
+        { "id": "mon_wormsnake", "fg": 22591, "rotates": false },
+        { "id": "mon_wormsnake_baby", "fg": 22592, "rotates": false },
+        { "id": "mon_turtle_painted_baby", "fg": 22593, "bg": 11101, "rotates": false },
+        { "id": "mon_turtle_snapping_common_baby", "fg": 22594, "bg": 11108, "rotates": false },
+        { "id": "mon_rabbit_baby", "fg": 22595, "bg": 11101, "rotates": false },
+        { "id": "mon_wild_rabbit_baby", "fg": 22596, "bg": 11101, "rotates": false },
+        { "id": "mon_silverfish_nymph", "fg": 22597, "rotates": false },
+        { "id": "mon_snail_larva", "fg": 22598, "rotates": false },
+        { "id": "mon_worm_larva", "fg": 22599, "rotates": false },
+        { "id": "mon_mosquito_larva", "fg": 22600, "rotates": false },
+        { "id": "mon_centipede_house_larva", "fg": 22601, "rotates": false }
+      ]
+    },
+    {
+      "file": "monsters_06_variants.png",
+      "tiles": [  ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
