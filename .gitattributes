@@ -1,0 +1,4 @@
+*.png binary
+*.json -text
+*.txt -text
+*.md text eol=lf
