@@ -39211,6 +39211,31 @@
       ]
     },
     {
+      "file": "monsters_10_normal.png",
+      "tiles": [
+        { "id": "mon_zombie_officer", "fg": [{"weight": 1, "sprite": 22714}, {"weight": 1, "sprite": 22715}, {"weight": 1, "sprite": 22716}], "bg": 11110, "rotates": false },
+        { "id": "mon_zombie_soldier_lixa_police", "fg": [{"weight": 1, "sprite": 22717}, {"weight": 1, "sprite": 22718}, {"weight": 1, "sprite": 22719}], "bg": 11110, "rotates": false },
+        { "id": "mon_zombie_paramilitary", "fg": [{"weight": 1, "sprite": 22720}, {"weight": 1, "sprite": 22721}, {"weight": 1, "sprite": 22722}], "bg": 11110, "rotates": false },
+        { "id": "mon_zombie_nomex", "fg": [{"weight": 1, "sprite": 22723}, {"weight": 1, "sprite": 22724}, {"weight": 1, "sprite": 22725}], "bg": 11110, "rotates": false },
+        { "id": "mon_zombie_scientist_phavian", "fg": [{"weight": 1, "sprite": 22726}, {"weight": 1, "sprite": 22727}, {"weight": 1, "sprite": 22728}], "bg": 11110, "rotates": false },
+        { "id": "mon_cat_black", "fg": 22729, "bg": 11108, "rotates": false },
+        { "id": "mon_cat_black_kitten", "fg": 22730, "bg": 11106, "rotates": false },
+        { "id": "mon_cat_isherwood", "fg": 22731, "bg": 11108, "rotates": false },
+        { "id": "mon_cat_liquid", "fg": 22732, "bg": 11106, "rotates": false },
+        { "id": "mon_cat_void", "fg": 22733, "bg": 11108, "rotates": false },
+        { "id": "mon_dog_mutant_loper", "fg": 22734, "bg": 11110, "rotates": false },
+        { "id": "mon_dog_mutant_mauler", "fg": 22735, "bg": 11110, "rotates": false },
+        { "id": "mon_dog_mutant_thrasher", "fg": 22736, "bg": 11110, "rotates": false },
+        { "id": "mon_dog_telekenetic", "fg": 22737, "bg": 11110, "rotates": false },
+        { "id": "mon_hellhound", "fg": 22738, "bg": 11110, "rotates": false },
+        { "id": "mon_zombie_goat", "fg": 22739, "bg": 11110, "rotates": false },
+        { "id": "mon_zombie_sheep", "fg": 22740, "bg": 11110, "rotates": false },
+        { "id": "mon_triffid_clairsentient", "fg": 22741, "bg": 11110, "rotates": false },
+        { "id": "mon_triffid_pyrokinetic", "fg": 22742, "bg": 11110, "rotates": false },
+        { "id": "mon_triffid_teleporter", "fg": 22743, "bg": 11110, "rotates": false }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
