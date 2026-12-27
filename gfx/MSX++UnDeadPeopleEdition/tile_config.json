@@ -39042,6 +39042,35 @@
       "tiles": [  ]
     },
     {
+      "file": "monsters_05_normal.png",
+      "tiles": [
+        { "id": "mon_feral_human_clair2", "fg": [ { "weight": 1, "sprite": 22550 }, { "weight": 1, "sprite": 22570 }, { "weight": 1, "sprite": 22571 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_electrokin2", "fg": [ { "weight": 1, "sprite": 22551 }, { "weight": 1, "sprite": 22572 }, { "weight": 1, "sprite": 22573 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_pyrokin2", "fg": [ { "weight": 1, "sprite": 22552 }, { "weight": 1, "sprite": 22574 }, { "weight": 1, "sprite": 22575 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_photokin2", "fg": [ { "weight": 1, "sprite": 22553 }, { "weight": 1, "sprite": 22576 }, { "weight": 1, "sprite": 22577 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_porter2", "fg": [ { "weight": 1, "sprite": 22554 }, { "weight": 1, "sprite": 22578 }, { "weight": 1, "sprite": 22579 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_telekin", "fg": [ { "weight": 1, "sprite": 22555 }, { "weight": 1, "sprite": 22580 }, { "weight": 1, "sprite": 22581 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_amalgamation_breather", "fg": 22556, "bg": 11108, "rotates": false },
+        { "id": "mon_centipede_larva", "fg": 22557, "rotates": false },
+        { "id": "mon_cicada_nymph", "fg": 22558, "rotates": false },
+        { "id": "mon_crayfish_giant_larva", "fg": 22559, "rotates": false },
+        { "id": "mon_firefly_larva", "fg": 22560, "rotates": false },
+        { "id": "mon_lady_bug_larva", "fg": 22561, "bg": 11108, "rotates": false },
+        { "id": "mon_mole_cricket_nymph", "fg": 22562, "bg": 11108, "rotates": false },
+        { "id": "mon_caterpillar_butterfly", "fg": 22563, "bg": 11108, "rotates": false },
+        { "id": "mon_moth_cocoon", "fg": 22564, "bg": 11108, "rotates": false },
+        { "id": "mon_spider_jumping_giant_s", "fg": 22565, "rotates": false },
+        { "id": "mon_spider_trapdoor_s", "fg": 22566, "rotates": false },
+        { "id": "mon_spider_wolf_giant_s", "fg": 22567, "rotates": false },
+        { "id": "mon_sparrow", "fg": 22568, "bg": 11104, "rotates": false },
+        { "id": "mon_hare_baby", "fg": 22569, "bg": 11104, "rotates": false }
+      ]
+    },
+    {
+      "file": "monsters_05_variants.png",
+      "tiles": [  ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
