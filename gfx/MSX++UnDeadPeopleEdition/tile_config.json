@@ -38897,6 +38897,12 @@
       ]
     },
     {
+      "file": "f_barber_chair.png",
+      "tiles": [
+        { "id": "f_barber_chair", "fg": [ 22416, 22417, 22418, 22419 ], "rotates": true }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
