@@ -39129,6 +39129,31 @@
       "tiles": [  ]
     },
     {
+      "file": "monsters_08_normal.png",
+      "tiles": [
+        { "id": "mon_bluejay_chick", "fg": 22644, "bg": 11104, "rotates": false },
+        { "id": "mon_cardinal_chick", "fg": 22645, "bg": 11104, "rotates": false },
+        { "id": "mon_chickadee_chick", "fg": 22646, "bg": 11104, "rotates": false },
+        { "id": "mon_hummingbird_chick", "fg": 22647, "bg": 11104, "rotates": false },
+        { "id": "mon_pigeon_passenger_chick", "fg": 22648, "bg": 11104, "rotates": false },
+        { "id": "mon_robin_chick", "fg": 22649, "bg": 11104, "rotates": false },
+        { "id": "mon_sparrow_chick", "fg": 22650, "bg": 11104, "rotates": false },
+        { "id": "mon_waxwing_chick", "fg": 22651, "bg": 11104, "rotates": false },
+        { "id": "mon_woodpecker_chick", "fg": 22652, "bg": 11104, "rotates": false },
+        { "id": "mon_fry_crayfish", "fg": 22653, "rotates": false },
+        { "id": "mon_fry_bluegill", "fg": 22654, "rotates": false },
+        { "id": "mon_fry_carp", "fg": 22655, "rotates": false },
+        { "id": "mon_fry_channel_catfish", "fg": 22656, "rotates": false },
+        { "id": "mon_fry_perch", "fg": 22657, "rotates": false },
+        { "id": "mon_fry_pike", "fg": 22658, "rotates": false },
+        { "id": "mon_fry_pumpkinseed", "fg": 22659, "rotates": false },
+        { "id": "mon_fry_rainbow_trout", "fg": 22660, "rotates": false },
+        { "id": "mon_fry_salmon", "fg": 22661, "rotates": false },
+        { "id": "mon_fry_bowfin", "fg": 22662, "rotates": false },
+        { "id": "mon_fry_mutant_salmon", "fg": 22663, "rotates": false }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
