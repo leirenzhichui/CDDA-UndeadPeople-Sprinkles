@@ -371,8 +371,8 @@
         { "id": "reloaded_46mm", "fg": 179, "bg": 11109, "rotates": false },
         { "id": "500_Magnum", "fg": 180, "bg": 11109, "rotates": false },
         { "id": "overlay_wielded_500_Magnum", "fg": 180, "rotates": false },
-        { "id": "bp_500_Magnum", "fg": [  ], "bg": 11109, "rotates": false },
-        { "id": "overlay_wielded_bp_500_Magnum", "fg": [  ], "rotates": false },
+        { "id": "bp_500_Magnum", "fg": 181, "bg": 11109, "rotates": false },
+        { "id": "overlay_wielded_bp_500_Magnum", "fg": 181, "rotates": false },
         { "id": "overlay_wielded_reloaded_500_Magnum", "fg": 182, "rotates": false },
         { "id": "reloaded_500_Magnum", "fg": 182, "bg": 11109, "rotates": false },
         { "id": "50_incendiary", "fg": 183, "bg": 11109, "rotates": false },
@@ -38901,6 +38901,116 @@
       "tiles": [
         { "id": "f_barber_chair", "fg": [ 22416, 22417, 22418, 22419 ], "rotates": true }
       ]
+    },
+    {
+      "file": "monsters_01_large.png",
+      "//": "range 22420 to 22424",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "mon_afs_headless_horror", "fg": [ { "weight": 1, "sprite": 22420 }, { "weight": 1, "sprite": 22472 }, { "weight": 1, "sprite": 22473 } ], "rotates": false },
+        { "id": "mon_meat_hunk", "fg": [ { "weight": 1, "sprite": 22421 }, { "weight": 1, "sprite": 22474 }, { "weight": 1, "sprite": 22475 } ], "rotates": false },
+        { "id": "mon_nether_huntsman", "fg": [ { "weight": 1, "sprite": 22422 }, { "weight": 1, "sprite": 22476 }, { "weight": 1, "sprite": 22477 } ], "rotates": false },
+        { "id": "mon_zombie_psi_void", "fg": [ { "weight": 1, "sprite": 22423 }, { "weight": 1, "sprite": 22478 }, { "weight": 1, "sprite": 22479 } ], "rotates": false },
+        { "id": "mon_moth_titan", "fg": 22424, "rotates": false }
+      ]
+    },
+    {
+      "file": "monsters_01_normal.png",
+      "//": "range 22425 to 22429",
+      "tiles": [
+        { "id": "mon_zombie_tear_gasbag", "fg": [ { "weight": 1, "sprite": 22425 }, { "weight": 1, "sprite": 22502 }, { "weight": 1, "sprite": 22503 } ], "rotates": false },
+        { "id": "mon_feral_scientist_psychic", "fg": [ { "weight": 1, "sprite": 22426 }, { "weight": 1, "sprite": 22486 }, { "weight": 1, "sprite": 22487 } ], "rotates": false },
+        { "id": "mon_amalgamation_telekinetic_shielder", "fg": 22427, "rotates": false },
+        { "id": "mon_amalgamation_telepathic_distractor", "fg": 22428, "rotates": false },
+        { "id": "mon_slime_ocularium", "fg": 22429, "rotates": false }
+      ]
+    },
+    {
+      "file": "monsters_02_large.png",
+      "//": "range 22430 to 22434",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "mon_tusked_moose", "fg": 22430, "bg": 21207, "rotates": false },
+        { "id": "mon_ocean_zhark", "fg": 22431, "rotates": false },
+        { "id": "mon_zllama", "fg": 22432, "rotates": false },
+        { "id": "mon_butterfly_titan", "fg": 22433, "rotates": false },
+        { "id": "mon_centipede_house", "fg": 22434, "rotates": false }
+      ]
+    },
+    {
+      "file": "monsters_02_normal.png",
+      "//": "range 22435 to 22449",
+      "tiles": [
+        { "id": "mon_feral_cop", "fg": [ { "weight": 1, "sprite": 22435 }, { "weight": 1, "sprite": 22480 }, { "weight": 1, "sprite": 22481 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_prisoner", "fg": [ { "weight": 1, "sprite": 22436 }, { "weight": 1, "sprite": 22484 }, { "weight": 1, "sprite": 22485 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_zombie_fursuit", "fg": [ { "weight": 1, "sprite": 22437 }, { "weight": 1, "sprite": 22504 }, { "weight": 1, "sprite": 22505 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_zombie_nullpsi", "fg": [ { "weight": 1, "sprite": 22438 }, { "weight": 1, "sprite": 22506 }, { "weight": 1, "sprite": 22507 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_zombie_concentration_ender", "fg": [ { "weight": 1, "sprite": 22439 }, { "weight": 1, "sprite": 22508 }, { "weight": 1, "sprite": 22509 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_electrokin3", "fg": [ { "weight": 1, "sprite": 22440 }, { "weight": 1, "sprite": 22496 }, { "weight": 1, "sprite": 22497 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_pyrokin3", "fg": [ { "weight": 1, "sprite": 22441 }, { "weight": 1, "sprite": 22498 }, { "weight": 1, "sprite": 22499 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_mausketeer", "fg": [ { "weight": 1, "sprite": 22442 }, { "weight": 1, "sprite": 22514 }, { "weight": 1, "sprite": 22515 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_fear_hawk", "fg": 22443, "rotates": false },
+        { "id": "mon_nether_leech_lab_devourer", "fg": 22444, "bg": 11110, "rotates": false },
+        { "id": "mon_octupus_stalker", "fg": 22445, "rotates": false },
+        { "id": "mon_cicada", "fg": 22446, "rotates": false },
+        { "id": "mon_silverfish", "fg": 22447, "bg": 11110, "rotates": false },
+        { "id": "mon_lady_bug", "fg": 22448, "bg": 11110, "rotates": false },
+        { "id": "mon_amalgamation_vitakinetic_debuffer", "fg": 22449, "bg": 11110, "rotates": false }
+      ]
+    },
+    {
+      "file": "monsters_03_large.png",
+      "//": "range 22450 to 22454",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "mon_mutant_salmon_huge", "fg": 22450, "rotates": false },
+        { "id": "mon_mutant_salmon_mega", "fg": 22451, "rotates": false },
+        { "id": "mon_butterfly_giant", "fg": 22452, "rotates": false },
+        { "id": "mon_moth_giant", "fg": 22453, "rotates": false },
+        { "id": "mon_feral_human_telekin3", "fg": [ { "weight": 1, "sprite": 22454 }, { "weight": 1, "sprite": 22470 }, { "weight": 1, "sprite": 22471 } ], "rotates": false }
+      ]
+    },
+    {
+      "file": "monsters_03_normal.png",
+      "//": "range 22455 to 22469",
+      "tiles": [
+        { "id": "mon_feral_cop_fungal_infected", "fg": [ { "weight": 1, "sprite": 22455 }, { "weight": 1, "sprite": 22482 }, { "weight": 1, "sprite": 22483 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_security_psychic", "fg": [ { "weight": 1, "sprite": 22456 }, { "weight": 1, "sprite": 22488 }, { "weight": 1, "sprite": 22489 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_security_captain_psychic", "fg": [ { "weight": 1, "sprite": 22457 }, { "weight": 1, "sprite": 22490 }, { "weight": 1, "sprite": 22491 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_clair3", "fg": [ { "weight": 1, "sprite": 22458 }, { "weight": 1, "sprite": 22492 }, { "weight": 1, "sprite": 22493 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_porter3", "fg": [ { "weight": 1, "sprite": 22459 }, { "weight": 1, "sprite": 22494 }, { "weight": 1, "sprite": 22495 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_zombie_blank", "fg": [ { "weight": 1, "sprite": 22460 }, { "weight": 1, "sprite": 22510 }, { "weight": 1, "sprite": 22511 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_photokin3", "fg": [ { "weight": 1, "sprite": 22461 }, { "weight": 1, "sprite": 22500 }, { "weight": 1, "sprite": 22501 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_tainted_shadow", "fg": [ { "weight": 1, "sprite": 22462 }, { "weight": 1, "sprite": 22512 }, { "weight": 1, "sprite": 22513 } ], "rotates": false },
+        { "id": "mon_nether_cucumber", "fg": 22463, "bg": 11110, "rotates": false },
+        { "id": "mon_amalgamation_breather_hub", "fg": 22464, "bg": 11110, "rotates": false },
+        { "id": "mon_antlion_larva", "fg": 22465, "rotates": false },
+        { "id": "mon_tunnel_rat", "fg": 22466, "bg": 11110, "rotates": false },
+        { "id": "mon_teke_mouse", "fg": [ { "weight": 1, "sprite": 22467 }, { "weight": 1, "sprite": 22516 }, { "weight": 1, "sprite": 22517 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_ferret", "fg": 22468, "bg": 11101, "rotates": false },
+        { "id": "mon_raven", "fg": 22469, "bg": 11110, "rotates": false }
+      ]
+    },
+    {
+      "file": "humanoids_large.png",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [  ]
+    },
+    {
+      "file": "humanoids_normal.png",
+      "tiles": [  ]
     },
     {
       "file": "fallback.png",
