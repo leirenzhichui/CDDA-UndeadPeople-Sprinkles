@@ -39100,6 +39100,35 @@
       "tiles": [  ]
     },
     {
+      "file": "monsters_07_normal.png",
+      "tiles": [
+        { "id": "mon_feral_human_electrokin", "fg": [ { "weight": 1, "sprite": 22614 }, { "weight": 1, "sprite": 22634 }, { "weight": 1, "sprite": 22635 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_pyrokin", "fg": [ { "weight": 1, "sprite": 22615 }, { "weight": 1, "sprite": 22636 }, { "weight": 1, "sprite": 22637 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_photokin", "fg": [ { "weight": 1, "sprite": 22616 }, { "weight": 1, "sprite": 22638 }, { "weight": 1, "sprite": 22639 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_porter", "fg": [ { "weight": 1, "sprite": 22617 }, { "weight": 1, "sprite": 22640 }, { "weight": 1, "sprite": 22641 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_vita3_revived", "fg": [ { "weight": 1, "sprite": 22618 }, { "weight": 1, "sprite": 22642 }, { "weight": 1, "sprite": 22643 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_lab_ratkin", "fg": 22619, "bg": 11108, "rotates": false },
+        { "id": "mon_fly_larva", "fg": 22620, "rotates": false },
+        { "id": "mon_moth_fly_larva", "fg": 22621, "rotates": false },
+        { "id": "mon_caterpillar_moth", "fg": 22622, "bg": 11108, "rotates": false },
+        { "id": "mon_butterfly_cocoon", "fg": 22623, "bg": 11108, "rotates": false },
+        { "id": "mon_duck_domestic_chick", "fg": 22624, "bg": 11104, "rotates": false },
+        { "id": "mon_goose_chick", "fg": 22625, "bg": 11104, "rotates": false },
+        { "id": "mon_grebe_chick", "fg": 22626, "bg": 11104, "rotates": false },
+        { "id": "mon_coot_chick", "fg": 22627, "bg": 11104, "rotates": false },
+        { "id": "mon_moorhen_chick", "fg": 22628, "bg": 11104, "rotates": false },
+        { "id": "mon_cormorant_chick", "fg": 22629, "bg": 11104, "rotates": false },
+        { "id": "mon_guinea_fowl_chick", "fg": 22630, "bg": 11104, "rotates": false },
+        { "id": "mon_turkey_domestic_chick", "fg": 22631, "bg": 11104, "rotates": false },
+        { "id": "mon_pigeon_chick", "fg": 22632, "bg": 11104, "rotates": false },
+        { "id": "mon_raven_chick", "fg": 22633, "bg": 11104, "rotates": false }
+      ]
+    },
+    {
+      "file": "monsters_07_variants.png",
+      "tiles": [  ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
