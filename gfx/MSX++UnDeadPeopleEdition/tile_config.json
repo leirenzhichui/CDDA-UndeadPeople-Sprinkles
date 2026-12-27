@@ -39013,6 +39013,35 @@
       "tiles": [  ]
     },
     {
+      "file": "monsters_04_normal.png",
+      "tiles": [
+        { "id": "mon_feral_human_bio3", "fg": [ { "weight": 1, "sprite": 22518 }, { "weight": 1, "sprite": 22538 }, { "weight": 1, "sprite": 22539 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_teep2", "fg": [ { "weight": 1, "sprite": 22519 }, { "weight": 1, "sprite": 22540 }, { "weight": 1, "sprite": 22541 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_teep3", "fg": [ { "weight": 1, "sprite": 22520 }, { "weight": 1, "sprite": 22542 }, { "weight": 1, "sprite": 22543 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_vita", "fg": [ { "weight": 1, "sprite": 22521 }, { "weight": 1, "sprite": 22544 }, { "weight": 1, "sprite": 22545 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_feral_human_vita3", "fg": [ { "weight": 1, "sprite": 22522 }, { "weight": 1, "sprite": 22546 }, { "weight": 1, "sprite": 22547 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_pack_rat", "fg": [ { "weight": 1, "sprite": 22523 }, { "weight": 1, "sprite": 22548 }, { "weight": 1, "sprite": 22549 } ], "bg": 11110, "rotates": false },
+        { "id": "mon_big_rat", "fg": 22524, "bg": 11108, "rotates": false },
+        { "id": "mon_cardinal", "fg": 22525, "bg": 11104, "rotates": false },
+        { "id": "mon_chickadee", "fg": 22526, "bg": 11104, "rotates": false },
+        { "id": "mon_hummingbird", "fg": 22527, "rotates": false },
+        { "id": "mon_pigeon_passenger", "fg": 22528, "rotates": false },
+        { "id": "mon_guinea_fowl", "fg": 22529, "bg": 11108, "rotates": false },
+        { "id": "mon_waxwing", "fg": 22530, "bg": 11104, "rotates": false },
+        { "id": "mon_gartersnake", "fg": 22531, "bg": 11108, "rotates": false },
+        { "id": "mon_skink_fivelined", "fg": 22532, "bg": 11108, "rotates": false },
+        { "id": "mon_turtle_painted", "fg": 22533, "bg": 11108, "rotates": false },
+        { "id": "mon_turtle_snapping_common", "fg": 22534, "bg": 11108, "rotates": false },
+        { "id": "mon_butterfly", "fg": 22535, "rotates": false },
+        { "id": "mon_moth", "fg": 22536, "rotates": false },
+        { "id": "mon_moth_fly", "fg": 22537, "rotates": false }
+      ]
+    },
+    {
+      "file": "monsters_04_variants.png",
+      "tiles": [  ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
