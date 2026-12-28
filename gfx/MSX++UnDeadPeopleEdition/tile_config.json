@@ -39403,6 +39403,51 @@
       ]
     },
     {
+      "file": "furniture_12_normal.png",
+      "//": "range 22953 to 22984",
+      "tiles": [
+        { "id": "f_styling_station", "fg": 22953, "rotates": false },
+        { "id": "f_beanbag", "fg": 22954, "rotates": false },
+        { "id": "f_exam_chair", "fg": [22955, 22956, 22957, 22958], "rotates": true },
+        { "id": "f_oxygen_concentrator", "fg": 22959, "rotates": false },
+        { "id": "f_bed_down", "fg": 22960, "rotates": false, "multitile": true,
+          "additional_tiles": [
+            { "id": "center", "fg": 22961 },
+            { "id": "corner", "fg": [22962, 22963, 22964, 22965] },
+            { "id": "t_connection", "fg": [22972, 22973, 22974, 22975] },
+            { "id": "edge", "fg": [22966, 22967] },
+            { "id": "end_piece", "fg": [22968, 22969, 22970, 22971] },
+            { "id": "unconnected", "fg": 22976 }
+          ]
+        },
+        { "id": "f_log_stack_short", "fg": 22977, "rotates": false },
+        { "id": "f_log_stack_mid", "fg": 22978, "rotates": false },
+        { "id": "f_plank_stack_short", "fg": 22979, "rotates": false },
+        { "id": "f_plank_stack_mid", "fg": 22980, "rotates": false },
+        { "id": "f_pipe_stack_short", "fg": 22981, "rotates": false },
+        { "id": "f_pipe_stack_mid", "fg": 22982, "rotates": false },
+        { "id": "f_brick_stack_short", "fg": 22983, "rotates": false },
+        { "id": "f_brick_stack_mid", "fg": 22984, "rotates": false }
+      ]
+    },
+    {
+      "file": "furniture_12_large.png",
+      "//": "range 22985 to 22991",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "f_bunkbed_down", "fg": 22985, "rotates": false },
+        { "id": "f_training_dummy_light", "fg": 22986, "rotates": false },
+        { "id": "f_training_dummy_heavy", "fg": 22987, "rotates": false },
+        { "id": "f_log_stack_tall", "fg": 22988, "rotates": false },
+        { "id": "f_plank_stack_tall", "fg": 22989, "rotates": false },
+        { "id": "f_pipe_stack_tall", "fg": 22990, "rotates": false },
+        { "id": "f_brick_stack_tall", "fg": 22991, "rotates": false }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
