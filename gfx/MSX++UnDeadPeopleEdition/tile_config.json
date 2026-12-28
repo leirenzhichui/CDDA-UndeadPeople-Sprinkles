@@ -39885,6 +39885,52 @@
       ]
     },
     {
+      "file": "furniture_24_normal.png",
+      "//": "range 23442 to 23496",
+      "tiles": [
+        { "id": "f_glassedbody_1", "fg": 23442, "rotates": false },
+        { "id": "f_glassedbody_2", "fg": 23443, "rotates": false },
+        { "id": "f_glassedbody_3", "fg": 23444, "rotates": false },
+        { "id": "f_glassedbody_4", "fg": 23445, "rotates": false },
+        { "id": "f_glassedbody_5", "fg": 23446, "rotates": false },
+        { "id": "f_glassedbody_6", "fg": 23447, "rotates": false },
+        { "id": "f_glassedbody_7", "fg": 23448, "rotates": false },
+        { "id": "f_glassedbody_8", "fg": 23449, "rotates": false },
+        { "id": "f_glassedbody_9", "fg": 23450, "rotates": false },
+        { "id": "f_glassedbody_10", "fg": 23451, "rotates": false },
+        { "id": "f_glassedbody_11", "fg": 23452, "rotates": false },
+        { "id": "f_large_skin_door", "fg": 23453, "rotates": false },
+        { "id": "f_large_skin_door_o", "fg": 23454, "rotates": false },
+        { "id": "f_large_skin_groundsheet", "fg": 23455, "rotates": false },
+        { "id": "f_skin_center_groundsheet", "fg": 23456, "rotates": false },
+        { "id": "f_large_skin_wall", "fg": 23472, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23457}, {"id": "corner", "fg": [23458, 23459, 23460, 23461]}, {"id": "t_connection", "fg": [23468, 23469, 23470, 23471]}, {"id": "edge", "fg": [23462, 23463]}, {"id": "end_piece", "fg": [23464, 23465, 23466, 23467]}, {"id": "unconnected", "fg": 23472}] },
+        { "id": "f_sunkenhelicopter_seat_rotating", "fg": [23473, 23474, 23475, 23476], "rotates": true },
+        { "id": "f_table_fancy", "fg": 23492, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23477}, {"id": "corner", "fg": [23478, 23479, 23480, 23481]}, {"id": "t_connection", "fg": [23488, 23489, 23490, 23491]}, {"id": "edge", "fg": [23482, 23483]}, {"id": "end_piece", "fg": [23484, 23485, 23486, 23487]}, {"id": "unconnected", "fg": 23492}] },
+        { "id": "f_nuclear_fuel_cell", "fg": 23493, "rotates": false },
+        { "id": "f_infinityore", "fg": 23494, "rotates": false },
+        { "id": "f_infinitystone", "fg": 23495, "rotates": false },
+        { "id": "f_LIXA_unfold_barrier", "fg": 23496, "rotates": false }
+      ]
+    },
+    {
+      "file": "furniture_24_large.png",
+      "//": "range 23497 to 23506",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "f_nether_crystal_structure", "fg": 23497, "rotates": false },
+        { "id": "f_exitportal", "fg": 23498, "rotates": false },
+        { "id": "f_returnportal", "fg": 23499, "rotates": false },
+        { "id": "f_islandstatue", "fg": 23500, "rotates": false },
+        { "id": "f_infinitree1", "fg": 23501, "rotates": false },
+        { "id": "f_triple_bunkbed", "fg": 23502, "rotates": false },
+        { "id": "f_vine_up", "fg": [{"weight": 25, "sprite": 23503}, {"weight": 25, "sprite": 23504}], "rotates": false, "animated": true },
+        { "id": "f_web_up", "fg": [{"weight": 25, "sprite": 23505}, {"weight": 25, "sprite": 23506}], "rotates": false, "animated": true }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
