@@ -39484,6 +39484,42 @@
       ]
     },
     {
+      "file": "furniture_14_normal.png",
+      "//": "range 23018 to 23029",
+      "tiles": [
+        { "id": "f_sign_stop", "fg": 23018, "rotates": false },
+        { "id": "f_wind_vane", "fg": 23019, "rotates": false },
+        { "id": "f_stook_empty", "fg": 23020, "rotates": false },
+        { "id": "f_stook_full", "fg": 23021, "rotates": false },
+        { "id": "f_hd_compressor_unit", "fg": 23022, "rotates": false },
+        { "id": "f_screw_press", "fg": 23023, "rotates": false },
+        { "id": "f_firefly_terrarium", "fg": 23024, "rotates": false },
+        { "id": "f_torah_ark", "fg": 23025, "rotates": false },
+        { "id": "f_battlefield_cross", "fg": 23026, "rotates": false },
+        { "id": "f_bullettrailer_toilet", "fg": 23027, "rotates": false },
+        { "id": "f_cardboard_floor", "fg": 23028, "rotates": false },
+        { "id": "f_cardboard_roof", "fg": 23029, "rotates": false }
+      ]
+    },
+    {
+      "file": "furniture_14_large.png",
+      "//": "range 23030 to 23037",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "f_cardboard_door", "fg": 23030, "rotates": false },
+        { "id": "f_cardboard_door_o", "fg": 23031, "rotates": false },
+        { "id": "f_hoist_rope", "fg": 23032, "rotates": false },
+        { "id": "f_hoist_pulley", "fg": 23033, "rotates": false },
+        { "id": "f_hoist_chain", "fg": 23034, "rotates": false },
+        { "id": "f_metal_detector", "fg": 23035, "rotates": false },
+        { "id": "f_lighthouse_light", "fg": 23036, "rotates": false },
+        { "id": "f_exodii_locator_antenna", "fg": 23037, "rotates": false }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
