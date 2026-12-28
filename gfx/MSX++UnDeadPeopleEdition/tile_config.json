@@ -39931,6 +39931,56 @@
       ]
     },
     {
+      "file": "terrain_25_normal.png",
+      "//": "range 23507 to 23526",
+      "tiles": [
+        { "id": "t_brick_floor", "fg": [{"weight": 1, "sprite": 23507}, {"weight": 1, "sprite": 23508}], "rotates": false },
+        { "id": "t_brick_roof", "fg": 23509, "rotates": false },
+        { "id": "t_brick_oven_base", "fg": 23510, "rotates": false, "bg": 11068 },
+        { "id": "t_canvas_roof", "fg": [{"weight": 1, "sprite": 23511}, {"weight": 1, "sprite": 23512}], "rotates": false },
+        { "id": "t_broken_metal_floor", "fg": [{"weight": 1, "sprite": 23513}, {"weight": 1, "sprite": 23514}, {"weight": 1, "sprite": 23515}], "rotates": false },
+        { "id": "t_rubber_mulch", "fg": [{"weight": 1, "sprite": 23516}, {"weight": 1, "sprite": 23517}], "rotates": false },
+        { "id": "t_thconc_warning", "fg": 23518, "rotates": false },
+        { "id": "t_pit_straw", "fg": [{"weight": 1, "sprite": 23519}, {"weight": 1, "sprite": 23520}], "rotates": false, "bg": 11068 },
+        { "id": "t_concrete_ramp_down_high", "fg": 23521, "rotates": false },
+        { "id": "t_concrete_ramp_down_low", "fg": 23522, "rotates": false },
+        { "id": "t_concrete_ramp_up_high", "fg": 23523, "rotates": false },
+        { "id": "t_concrete_ramp_up_low", "fg": 23524, "rotates": false },
+        { "id": "t_apiary", "fg": 23525, "rotates": false, "bg": 11068 },
+        { "id": "t_apiary_empty", "fg": 23526, "rotates": false, "bg": 11068 }
+      ]
+    },
+    {
+      "file": "terrain_25_walls.png",
+      "//": "range 23527 to 23590",
+      "tiles": [
+        { "id": "t_embrasure_adobe_brick", "fg": 23542, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23527, "bg": 16126}, {"id": "corner", "fg": [23528, 23529, 23530, 23531], "bg": 16126}, {"id": "t_connection", "fg": [23538, 23539, 23540, 23541], "bg": 16126}, {"id": "edge", "fg": [23532, 23533], "bg": 16126}, {"id": "end_piece", "fg": [23534, 23535, 23536, 23537], "bg": 16126}, {"id": "unconnected", "fg": 23542, "bg": 16126}] },
+        { "id": "t_embrasure_brick", "fg": 23558, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23543, "bg": 11098}, {"id": "corner", "fg": [23544, 23545, 23546, 23547], "bg": 11098}, {"id": "t_connection", "fg": [23554, 23555, 23556, 23557], "bg": 11098}, {"id": "edge", "fg": [23548, 23549], "bg": 11098}, {"id": "end_piece", "fg": [23550, 23551, 23552, 23553], "bg": 11098}, {"id": "unconnected", "fg": 23558, "bg": 11098}] },
+        { "id": "t_embrasure_rock", "fg": 23574, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23559}, {"id": "corner", "fg": [23560, 23561, 23562, 23563]}, {"id": "t_connection", "fg": [23570, 23571, 23572, 23573]}, {"id": "edge", "fg": [23564, 23565]}, {"id": "end_piece", "fg": [23566, 23567, 23568, 23569]}, {"id": "unconnected", "fg": 23574}] },
+        { "id": "t_embrasure_strconcrete", "fg": 23590, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23575, "bg": 11098}, {"id": "corner", "fg": [23576, 23577, 23578, 23579], "bg": 11098}, {"id": "t_connection", "fg": [23586, 23587, 23588, 23589], "bg": 11098}, {"id": "edge", "fg": [23580, 23581], "bg": 11098}, {"id": "end_piece", "fg": [23582, 23583, 23584, 23585], "bg": 11098}, {"id": "unconnected", "fg": 23590, "bg": 11098}] }
+      ]
+    },
+    {
+      "file": "terrain_25_large.png",
+      "//": "range 23591 to 23598",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "t_beehive_natural", "fg": 23592, "bg": 21200, "rotates": false },
+        { "id": "t_beehive_natural_season_spring", "fg": 23591, "bg": 21200, "rotates": false },
+        { "id": "t_beehive_natural_season_summer", "fg": 23592, "bg": 21200, "rotates": false },
+        { "id": "t_beehive_natural_season_autumn", "fg": 23593, "bg": 21200, "rotates": false },
+        { "id": "t_beehive_natural_season_winter", "fg": 23594, "bg": 21210, "rotates": false },
+        { "id": "t_tree_hawk_nest", "fg": 23596, "bg": 21200, "rotates": false },
+        { "id": "t_tree_hawk_nest_season_spring", "fg": 23595, "bg": 21200, "rotates": false },
+        { "id": "t_tree_hawk_nest_season_summer", "fg": 23596, "bg": 21200, "rotates": false },
+        { "id": "t_tree_hawk_nest_season_autumn", "fg": 23597, "bg": 21200, "rotates": false },
+        { "id": "t_tree_hawk_nest_season_winter", "fg": 23598, "bg": 21210, "rotates": false }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
