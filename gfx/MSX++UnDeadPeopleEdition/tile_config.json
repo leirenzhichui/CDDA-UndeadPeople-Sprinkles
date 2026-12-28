@@ -39813,6 +39813,42 @@
       ]
     },
     {
+      "file": "furniture_22_normal.png",
+      "//": "range 23387 to 23404",
+      "tiles": [
+        { "id": "f_atm", "fg": 23387, "rotates": false },
+        { "id": "f_atm_off", "fg": 23388, "rotates": false },
+        { "id": "f_console_broken_table", "fg": 23389, "rotates": false },
+        { "id": "f_lixa_whiteboard", "fg": 23390, "rotates": false },
+        { "id": "f_solar_unit_v2", "fg": 23391, "rotates": false },
+        { "id": "f_transporter_beacon", "fg": 23392, "rotates": false },
+        { "id": "f_LIXA_machinery_electronic", "fg": 23393, "rotates": false },
+        { "id": "f_manual_tire_changer", "fg": 23394, "rotates": false },
+        { "id": "f_water_heater_family", "fg": 23395, "rotates": false },
+        { "id": "f_dental_xray", "fg": 23396, "rotates": false },
+        { "id": "f_si_autodoc_2", "fg": [23397, 23398, 23399, 23400], "rotates": true },
+        { "id": "f_si_autodoc_3", "fg": [23401, 23402, 23403, 23404], "rotates": true }
+      ]
+    },
+    {
+      "file": "furniture_22_large.png",
+      "//": "range 23405 to 23412",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "f_balthazar_server", "fg": 23405, "rotates": false },
+        { "id": "f_melchior_unit", "fg": 23406, "rotates": false },
+        { "id": "f_catalytic_cracking_reactor", "fg": 23407, "rotates": false },
+        { "id": "f_xray", "fg": 23408, "rotates": false },
+        { "id": "f_sink_gravity", "fg": 23409, "rotates": false },
+        { "id": "f_noetic_resonance_detector", "fg": 23410, "rotates": false },
+        { "id": "f_telepathic_amplifier", "fg": 23411, "rotates": false },
+        { "id": "f_portal_stabilizer", "fg": 23412, "rotates": false }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
