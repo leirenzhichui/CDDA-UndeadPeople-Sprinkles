@@ -40063,6 +40063,32 @@
       ]
     },
     {
+      "file": "terrain_28_normal.png",
+      "//": "range 23757 to 23786",
+      "tiles": [
+        { "id": "t_barkfloor_noroof", "fg": [{"weight": 1, "sprite": 23757}, {"weight": 1, "sprite": 23758}, {"weight": 1, "sprite": 23759}], "rotates": false },
+        { "id": "t_floor_warped", "fg": [{"weight": 15, "sprite": 23760}, {"weight": 15, "sprite": 23761}, {"weight": 15, "sprite": 23762}, {"weight": 15, "sprite": 23763}], "rotates": false, "animated": true },
+        { "id": "t_warped_roof", "fg": [{"weight": 15, "sprite": 23764}, {"weight": 15, "sprite": 23765}, {"weight": 15, "sprite": 23766}, {"weight": 15, "sprite": 23767}], "rotates": false, "animated": true },
+        { "id": "t_saltwater_cube", "fg": [{"weight": 1, "sprite": 23768}, {"weight": 1, "sprite": 23769}, {"weight": 1, "sprite": 23770}], "rotates": false },
+        { "id": "t_nl_chasm", "fg": [{"weight": 1, "sprite": 23771}, {"weight": 1, "sprite": 23772}, {"weight": 1, "sprite": 23773}, {"weight": 1, "sprite": 23774}, {"weight": 1, "sprite": 23775}], "rotates": false },
+        { "id": "t_nl_mist", "fg": [{"weight": 15, "sprite": 23776}, {"weight": 15, "sprite": 23777}, {"weight": 15, "sprite": 23778}, {"weight": 15, "sprite": 23779}, {"weight": 15, "sprite": 23780}, {"weight": 15, "sprite": 23781}], "rotates": false, "animated": true },
+        { "id": "t_fungus_colony", "fg": [{"weight": 1, "sprite": 23782}, {"weight": 1, "sprite": 23783}, {"weight": 1, "sprite": 23784}], "rotates": false, "bg": 19528 },
+        { "id": "t_intercom_balthazar", "fg": 23785, "rotates": false },
+        { "id": "t_nuclear_reactor", "fg": 23786, "rotates": false, "bg": 16123 }
+      ]
+    },
+    {
+      "file": "terrain_28_links.png",
+      "//": "range 23787 to 23866",
+      "tiles": [
+        { "id": "t_folded_wall", "fg": 23802, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23787}, {"id": "corner", "fg": [23788, 23789, 23790, 23791]}, {"id": "t_connection", "fg": [23798, 23799, 23800, 23801]}, {"id": "edge", "fg": [23792, 23793]}, {"id": "end_piece", "fg": [23794, 23795, 23796, 23797]}, {"id": "unconnected", "fg": 23802}] },
+        { "id": "t_unfolded_wall", "fg": 23818, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23803}, {"id": "corner", "fg": [23804, 23805, 23806, 23807]}, {"id": "t_connection", "fg": [23814, 23815, 23816, 23817]}, {"id": "edge", "fg": [23808, 23809]}, {"id": "end_piece", "fg": [23810, 23811, 23812, 23813]}, {"id": "unconnected", "fg": 23818}] },
+        { "id": "t_carpet_base_wood", "fg": 23834, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23819, "bg": 11136}, {"id": "corner", "fg": [23820, 23821, 23822, 23823], "bg": 11136}, {"id": "t_connection", "fg": [23830, 23831, 23832, 23833], "bg": 11136}, {"id": "edge", "fg": [23824, 23825], "bg": 11136}, {"id": "end_piece", "fg": [23826, 23827, 23828, 23829], "bg": 11136}, {"id": "unconnected", "fg": 23834, "bg": 11136}], "bg": 11136 },
+        { "id": "t_nether_basalt", "fg": 23850, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23835}, {"id": "corner", "fg": [23836, 23837, 23838, 23839]}, {"id": "t_connection", "fg": [23846, 23847, 23848, 23849]}, {"id": "edge", "fg": [23840, 23841]}, {"id": "end_piece", "fg": [23842, 23843, 23844, 23845]}, {"id": "unconnected", "fg": 23850}] },
+        { "id": "t_wall_warped", "fg": 23866, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23851}, {"id": "corner", "fg": [23852, 23853, 23854, 23855]}, {"id": "t_connection", "fg": [23862, 23863, 23864, 23865]}, {"id": "edge", "fg": [23856, 23857]}, {"id": "end_piece", "fg": [23858, 23859, 23860, 23861]}, {"id": "unconnected", "fg": 23866}] }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
