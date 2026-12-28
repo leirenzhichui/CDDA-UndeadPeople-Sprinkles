@@ -39671,6 +39671,42 @@
       ]
     },
     {
+      "file": "furniture_19_normal.png",
+      "//": "range 23257 to 23271",
+      "tiles": [
+        { "id": "f_anvil_crude", "fg": 23257, "rotates": false },
+        { "id": "f_anvil_bronze", "fg": 23258, "rotates": false },
+        { "id": "f_anvil_heavy", "fg": 23259, "rotates": false },
+        { "id": "f_anvil_ingot", "fg": 23260, "rotates": false },
+        { "id": "f_anvil_scavenged", "fg": 23261, "rotates": false },
+        { "id": "f_fvat_wood_empty", "fg": 23262, "rotates": false },
+        { "id": "f_fvat_wood_full", "fg": 23263, "rotates": false },
+        { "id": "f_kiln_portable_empty", "fg": 23264, "rotates": false },
+        { "id": "f_kiln_portable_full", "fg": 23265, "rotates": false },
+        { "id": "f_makeshift_brazier", "fg": 23266, "rotates": false },
+        { "id": "f_portable_generator", "fg": 23267, "rotates": false },
+        { "id": "f_12000_gasoline_generator", "fg": 23268, "rotates": false },
+        { "id": "f_diesel_generator", "fg": 23269, "rotates": false },
+        { "id": "f_military_generator", "fg": 23270, "rotates": false },
+        { "id": "f_portable_stove", "fg": 23271, "rotates": false }
+      ]
+    },
+    {
+      "file": "furniture_19_large.png",
+      "//": "range 23272 to 23276",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "f_clay_oven", "fg": 23272, "rotates": false },
+        { "id": "f_fireplace_stone", "fg": 23273, "rotates": false },
+        { "id": "f_forge_artisan_0", "fg": 23274, "rotates": false },
+        { "id": "f_forge_artisan_1", "fg": 23275, "rotates": false },
+        { "id": "f_exodii_kiln", "fg": 23276, "rotates": false }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
