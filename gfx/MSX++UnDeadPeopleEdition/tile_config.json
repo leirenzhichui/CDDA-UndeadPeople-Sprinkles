@@ -39981,6 +39981,46 @@
       ]
     },
     {
+      "file": "terrain_26_normal.png",
+      "//": "range 23599 to 23633",
+      "tiles": [
+        { "id": "t_alien_meadow_grass", "fg": [{"weight": 1, "sprite": 23599}, {"weight": 1, "sprite": 23600}, {"weight": 1, "sprite": 23601}], "rotates": false },
+        { "id": "t_alien_meadow_grass_long", "fg": [{"weight": 1, "sprite": 23602}, {"weight": 1, "sprite": 23603}, {"weight": 1, "sprite": 23606}, {"weight": 1, "sprite": 23607}], "rotates": false },
+        { "id": "t_alien_meadow_grass_tall", "fg": [{"weight": 1, "sprite": 23604}, {"weight": 1, "sprite": 23605}, {"weight": 1, "sprite": 23608}, {"weight": 1, "sprite": 23609}], "rotates": false },
+        { "id": "t_alien_meadow_tree_trap_roots_long_grass", "fg": [{"weight": 1, "sprite": 23602}, {"weight": 1, "sprite": 23603}, {"weight": 1, "sprite": 23606}, {"weight": 1, "sprite": 23607}], "rotates": false },
+        { "id": "t_alien_meadow_tree_trap_roots_tall_grass", "fg": [{"weight": 1, "sprite": 23604}, {"weight": 1, "sprite": 23605}, {"weight": 1, "sprite": 23608}, {"weight": 1, "sprite": 23609}], "rotates": false },
+        { "id": "t_alien_meadow_tree_trap_roots_obvious", "fg": [{"weight": 1, "sprite": 23610}, {"weight": 1, "sprite": 23611}], "rotates": false },
+        { "id": "t_alien_meadow_pond_goo", "fg": 23633, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": [{"weight": 1, "sprite": 23612}, {"weight": 1, "sprite": 23613}, {"weight": 1, "sprite": 23614}]}, {"id": "corner", "fg": [23619, 23620, 23621, 23622]}, {"id": "t_connection", "fg": [23629, 23630, 23631, 23632]}, {"id": "edge", "fg": [23623, 23624]}, {"id": "end_piece", "fg": [23625, 23626, 23627, 23628]}, {"id": "unconnected", "fg": 23633}] },
+        { "id": "t_alien_meadow_shrub_1", "fg": 23615, "rotates": false, "bg": [{"weight": 1, "sprite": 23599}, {"weight": 1, "sprite": 23600}, {"weight": 1, "sprite": 23601}] },
+        { "id": "t_alien_meadow_shrub_2", "fg": 23616, "rotates": false, "bg": [{"weight": 1, "sprite": 23599}, {"weight": 1, "sprite": 23600}, {"weight": 1, "sprite": 23601}] },
+        { "id": "t_alien_meadow_shrub_2_harvested", "fg": 23617, "rotates": false, "bg": [{"weight": 1, "sprite": 23599}, {"weight": 1, "sprite": 23600}, {"weight": 1, "sprite": 23601}] },
+        { "id": "t_alien_meadow_shrub_3", "fg": 23618, "rotates": false, "bg": [{"weight": 1, "sprite": 23599}, {"weight": 1, "sprite": 23600}, {"weight": 1, "sprite": 23601}] }
+      ]
+    },
+    {
+      "file": "terrain_26_large.png",
+      "//": "range 23634 to 23647",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "t_alien_meadow_tree_1", "fg": 23634, "rotates": false, "bg": [{"weight": 1, "sprite": 23646}, {"weight": 1, "sprite": 23647}] },
+        { "id": "t_alien_meadow_tree_2", "fg": 23635, "rotates": false, "bg": [{"weight": 1, "sprite": 23646}, {"weight": 1, "sprite": 23647}] },
+        { "id": "t_alien_meadow_tree_3", "fg": 23636, "rotates": false, "bg": [{"weight": 1, "sprite": 23646}, {"weight": 1, "sprite": 23647}] },
+        { "id": "t_alien_meadow_tree_3_harvested", "fg": 23637, "rotates": false, "bg": [{"weight": 1, "sprite": 23646}, {"weight": 1, "sprite": 23647}] },
+        { "id": "t_alien_meadow_tree_trap", "fg": 23638, "rotates": false, "bg": [{"weight": 1, "sprite": 23646}, {"weight": 1, "sprite": 23647}] },
+        { "id": "t_treetop", "fg": 23640, "rotates": false },
+        { "id": "t_treetop_season_spring", "fg": 23639, "rotates": false },
+        { "id": "t_treetop_season_summer", "fg": 23640, "rotates": false },
+        { "id": "t_treetop_season_autumn", "fg": 23641, "rotates": false },
+        { "id": "t_treetop_season_winter", "fg": 23642, "rotates": false },
+        { "id": "t_treetop_dead", "fg": 23643, "rotates": false },
+        { "id": "t_treetop_evergreen", "fg": 23644, "rotates": false },
+        { "id": "t_treetop_giant_fern", "fg": 23645, "rotates": false }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
