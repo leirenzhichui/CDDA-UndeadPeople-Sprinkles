@@ -40089,6 +40089,78 @@
       ]
     },
     {
+      "file": "terrain_29_normal.png",
+      "//": "range 23867 to 23911",
+      "tiles": [
+        { "id": "t_bullettrailer_brownfloor", "fg": 23867, "rotates": false },
+        { "id": "t_bullettrailer_ewall", "fg": 23868, "rotates": false },
+        { "id": "t_bullettrailer_inner_T", "fg": 23869, "rotates": false },
+        { "id": "t_bullettrailer_inner_door", "fg": 23870, "rotates": false },
+        { "id": "t_bullettrailer_inner_door_o", "fg": 23871, "rotates": false },
+        { "id": "t_bullettrailer_inner_eastcorner", "fg": 23872, "rotates": false },
+        { "id": "t_bullettrailer_inner_westcorner", "fg": 23873, "rotates": false },
+        { "id": "t_bullettrailer_nwall", "fg": 23874, "rotates": false },
+        { "id": "t_bullettrailer_nwall_eastcorner", "fg": 23875, "rotates": false },
+        { "id": "t_bullettrailer_nwall_westcorner", "fg": 23876, "rotates": false },
+        { "id": "t_bullettrailer_nwall_window", "fg": 23877, "rotates": false },
+        { "id": "t_bullettrailer_roof", "fg": 23878, "rotates": false },
+        { "id": "t_bullettrailer_swall", "fg": 23879, "rotates": false },
+        { "id": "t_bullettrailer_swall_door", "fg": 23880, "rotates": false },
+        { "id": "t_bullettrailer_swall_door_o", "fg": 23881, "rotates": false },
+        { "id": "t_bullettrailer_swall_eastcorner", "fg": 23882, "rotates": false },
+        { "id": "t_bullettrailer_swall_westcorner", "fg": 23883, "rotates": false },
+        { "id": "t_bullettrailer_swall_wheels", "fg": 23884, "rotates": false },
+        { "id": "t_bullettrailer_swall_windows", "fg": 23885, "rotates": false },
+        { "id": "t_bullettrailer_wwall", "fg": 23886, "rotates": false },
+        { "id": "t_sunkenhelicopter_floor", "fg": 23887, "rotates": false },
+        { "id": "t_sunkenhelicopter_floor_rotator", "fg": 23888, "rotates": false },
+        { "id": "t_sunkenhelicopter_frame", "fg": 23889, "rotates": false },
+        { "id": "t_sunkenhelicopter_quarterpanel_n_left", "fg": 23890, "rotates": false },
+        { "id": "t_sunkenhelicopter_quarterpanel_n_middle", "fg": 23891, "rotates": false },
+        { "id": "t_sunkenhelicopter_quarterpanel_n_right", "fg": 23892, "rotates": false },
+        { "id": "t_sunkenhelicopter_roof", "fg": 23893, "rotates": false },
+        { "id": "t_sunkenhelicopter_rotor", "fg": 23894, "rotates": false },
+        { "id": "t_sunkenhelicopter_wall_e", "fg": 23895, "rotates": false },
+        { "id": "t_sunkenhelicopter_wall_ne", "fg": 23896, "rotates": false },
+        { "id": "t_sunkenhelicopter_wall_nw", "fg": 23897, "rotates": false },
+        { "id": "t_sunkenhelicopter_wall_s", "fg": 23898, "rotates": false },
+        { "id": "t_sunkenhelicopter_wall_se", "fg": 23899, "rotates": false },
+        { "id": "t_sunkenhelicopter_wall_sw", "fg": 23900, "rotates": false },
+        { "id": "t_sunkenhelicopter_wall_w", "fg": 23901, "rotates": false },
+        { "id": "t_sunkenhelicopter_windshield_n", "fg": 23902, "rotates": false },
+        { "id": "t_avgas_pump", "fg": 23903, "rotates": false, "bg": 11099 },
+        { "id": "t_avgas_pump_smashed", "fg": 23904, "rotates": false, "bg": 11099 },
+        { "id": "t_gates_boom_barrier", "fg": 23905, "rotates": false },
+        { "id": "t_brick_oven", "fg": 23906, "rotates": false, "bg": 11098 },
+        { "id": "t_brick_oven_struct", "fg": 23907, "rotates": false, "bg": 11098 },
+        { "id": "t_covered_salt_water_well", "fg": 23908, "rotates": false, "bg": 11098 },
+        { "id": "t_salt_water_pump", "fg": 23909, "rotates": false, "bg": 11098 },
+        { "id": "t_wooden_well", "fg": 23910, "rotates": false, "bg": 11068 },
+        { "id": "t_drill_machinery", "fg": 23911, "rotates": false }
+      ]
+    },
+    {
+      "file": "terrain_29_large.png",
+      "//": "range 23912 to 23914",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "t_drill_string", "fg": 23912, "rotates": false, "bg": 21209 },
+        { "id": "t_underwater_drill_string", "fg": 23913, "rotates": false, "bg": 17065 },
+        { "id": "t_truss_pillar", "fg": 23914, "rotates": false, "bg": 21209 }
+      ]
+    },
+    {
+      "file": "terrain_29_links.png",
+      "//": "range 23915 to 23946",
+      "tiles": [
+        { "id": "t_boom_barrier_lowered", "fg": 23930, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23915, "bg": 11067}, {"id": "corner", "fg": [23916, 23917, 23918, 23919], "bg": 11067}, {"id": "t_connection", "fg": [23926, 23927, 23928, 23929], "bg": 11067}, {"id": "edge", "fg": [23920, 23921], "bg": 11067}, {"id": "end_piece", "fg": [23922, 23923, 23924, 23925], "bg": 11067}, {"id": "unconnected", "fg": 23930, "bg": 11067}], "bg": 11067 },
+        { "id": "t_cattle_feeder", "fg": 23946, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23931, "bg": 11068}, {"id": "corner", "fg": [23932, 23933, 23934, 23935], "bg": 11068}, {"id": "t_connection", "fg": [23942, 23943, 23944, 23945], "bg": 11068}, {"id": "edge", "fg": [23936, 23937], "bg": 11068}, {"id": "end_piece", "fg": [23938, 23939, 23940, 23941], "bg": 11068}, {"id": "unconnected", "fg": 23946, "bg": 11068}], "bg": 11068 }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
