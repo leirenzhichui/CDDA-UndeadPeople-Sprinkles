@@ -39635,6 +39635,42 @@
       ]
     },
     {
+      "file": "furniture_18_normal.png",
+      "//": "range 23237 to 23251",
+      "tiles": [
+        { "id": "f_board_map", "fg": 23237, "rotates": false },
+        { "id": "f_board_map_o", "fg": 23238, "rotates": false },
+        { "id": "f_board_map_b", "fg": 23239, "rotates": false },
+        { "id": "f_bulletin_evac", "fg": 23240, "rotates": false },
+        { "id": "f_vending_c_networked", "fg": 23241, "rotates": false },
+        { "id": "f_vending_c_off", "fg": 23242, "rotates": false },
+        { "id": "f_vending_reinforced_networked", "fg": 23243, "rotates": false },
+        { "id": "f_vending_reinforced_off", "fg": 23244, "rotates": false },
+        { "id": "f_chest_minifreezer", "fg": 23245, "rotates": false },
+        { "id": "f_minifreezer", "fg": 23246, "rotates": false },
+        { "id": "f_minifridge", "fg": 23247, "rotates": false },
+        { "id": "f_freezer", "fg": 23248, "rotates": false },
+        { "id": "f_display_freezer", "fg": 23249, "rotates": false },
+        { "id": "f_display_fridge", "fg": 23250, "rotates": false },
+        { "id": "f_gas_oven", "fg": 23251, "rotates": false }
+      ]
+    },
+    {
+      "file": "furniture_18_large.png",
+      "//": "range 23252 to 23256",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "f_glass_freezer", "fg": 23252, "rotates": false },
+        { "id": "f_glass_fridge_double", "fg": 23253, "rotates": false },
+        { "id": "f_heavy_duty_freezer", "fg": 23254, "rotates": false },
+        { "id": "f_heavy_duty_fridge", "fg": 23255, "rotates": false },
+        { "id": "f_gas_oven_microwave_combo", "fg": 23256, "rotates": false }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
