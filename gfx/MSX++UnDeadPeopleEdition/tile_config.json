@@ -40626,6 +40626,72 @@
       ]
     },
     {
+      "file": "effects_35_traps.png",
+      "//": "range 26251 to 26282",
+      "tiles": [
+        { "id": "tr_alien_tree_trap_roots", "fg": [{"weight": 95, "sprite": 26251}, {"weight": 12, "sprite": 26252}], "rotates": false, "animated": true },
+        { "id": "tr_caltrops_teeth", "fg": 26253, "rotates": false },
+        { "id": "tr_teeth", "fg": 26254, "rotates": false },
+        { "id": "tr_dormant_corpse", "fg": 26255, "rotates": false },
+        { "id": "tr_light_snare", "fg": 26256, "rotates": false },
+        { "id": "tr_mattress", "fg": 26257, "rotates": false },
+        { "id": "tr_down_mattress", "fg": 26258, "rotates": false },
+        { "id": "tr_swirling_vortex", "fg": [{"weight": 9, "sprite": 26259}, {"weight": 9, "sprite": 26260}, {"weight": 9, "sprite": 26261}, {"weight": 9, "sprite": 26262}, {"weight": 9, "sprite": 26263}, {"weight": 9, "sprite": 26264}], "rotates": false, "animated": true },
+        { "id": "tr_portal_dungeon_entrance", "fg": [{"weight": 9, "sprite": 26265}, {"weight": 9, "sprite": 26266}, {"weight": 9, "sprite": 26267}, {"weight": 9, "sprite": 26268}, {"weight": 9, "sprite": 26269}, {"weight": 9, "sprite": 26270}], "rotates": false, "animated": true },
+        { "id": "tr_portal_dungeon_exit", "fg": [{"weight": 9, "sprite": 26271}, {"weight": 9, "sprite": 26272}, {"weight": 9, "sprite": 26273}, {"weight": 9, "sprite": 26274}, {"weight": 9, "sprite": 26275}, {"weight": 9, "sprite": 26276}], "rotates": false, "animated": true },
+        { "id": "tr_portal_dungeon_next_level", "fg": [{"weight": 9, "sprite": 26277}, {"weight": 9, "sprite": 26278}, {"weight": 9, "sprite": 26279}, {"weight": 9, "sprite": 26280}, {"weight": 9, "sprite": 26281}, {"weight": 9, "sprite": 26282}], "rotates": false, "animated": true }
+      ]
+    },
+    {
+      "file": "effects_35_ambient.png",
+      "//": "range 26283 to 26327",
+      "tiles": [
+        { "id": "fd_bee_swarm", "fg": [{"weight": 6, "sprite": 26283}, {"weight": 6, "sprite": 26284}, {"weight": 6, "sprite": 26285}, {"weight": 6, "sprite": 26286}, {"weight": 6, "sprite": 26287}, {"weight": 6, "sprite": 26288}], "rotates": false, "animated": true },
+        { "id": "fd_bee_swarm_int1", "fg": [{"weight": 6, "sprite": 26283}, {"weight": 6, "sprite": 26284}, {"weight": 6, "sprite": 26285}, {"weight": 6, "sprite": 26286}, {"weight": 6, "sprite": 26287}, {"weight": 6, "sprite": 26288}], "rotates": false, "animated": true },
+        { "id": "fd_bee_swarm_int2", "fg": [{"weight": 6, "sprite": 26289}, {"weight": 6, "sprite": 26290}, {"weight": 6, "sprite": 26291}, {"weight": 6, "sprite": 26292}, {"weight": 6, "sprite": 26293}, {"weight": 6, "sprite": 26294}], "rotates": false, "animated": true },
+        { "id": "fd_bee_swarm_int3", "fg": [{"weight": 6, "sprite": 26295}, {"weight": 6, "sprite": 26296}, {"weight": 6, "sprite": 26297}, {"weight": 6, "sprite": 26298}, {"weight": 6, "sprite": 26299}, {"weight": 6, "sprite": 26300}], "rotates": false, "animated": true },
+        { "id": "fd_biolum", "fg": [{"weight": 12, "sprite": 26301}, {"weight": 12, "sprite": 26302}, {"weight": 12, "sprite": 26303}, {"weight": 12, "sprite": 26304}, {"weight": 12, "sprite": 26305}, {"weight": 12, "sprite": 26306}], "rotates": false, "animated": true },
+        { "id": "fd_biolum_int1", "fg": [{"weight": 12, "sprite": 26301}, {"weight": 12, "sprite": 26302}, {"weight": 12, "sprite": 26303}, {"weight": 12, "sprite": 26304}, {"weight": 12, "sprite": 26305}, {"weight": 12, "sprite": 26306}], "rotates": false, "animated": true },
+        { "id": "fd_biolum_int2", "fg": [{"weight": 12, "sprite": 26307}, {"weight": 12, "sprite": 26308}, {"weight": 12, "sprite": 26309}, {"weight": 12, "sprite": 26310}, {"weight": 12, "sprite": 26311}, {"weight": 12, "sprite": 26312}], "rotates": false, "animated": true },
+        { "id": "fd_biolum_int3", "fg": [{"weight": 12, "sprite": 26313}, {"weight": 12, "sprite": 26314}, {"weight": 12, "sprite": 26315}, {"weight": 12, "sprite": 26316}, {"weight": 12, "sprite": 26317}, {"weight": 12, "sprite": 26318}], "rotates": false, "animated": true },
+        { "id": "fd_dust", "fg": [{"weight": 1, "sprite": 26319}, {"weight": 1, "sprite": 26320}, {"weight": 1, "sprite": 26321}], "rotates": false },
+        { "id": "fd_dust_int1", "fg": [{"weight": 1, "sprite": 26319}, {"weight": 1, "sprite": 26320}, {"weight": 1, "sprite": 26321}], "rotates": false },
+        { "id": "fd_dust_int2", "fg": [{"weight": 1, "sprite": 26322}, {"weight": 1, "sprite": 26323}, {"weight": 1, "sprite": 26324}], "rotates": false },
+        { "id": "fd_splinters", "fg": [{"weight": 1, "sprite": 26325}, {"weight": 1, "sprite": 26326}, {"weight": 1, "sprite": 26327}], "rotates": false },
+        { "id": "fd_splinters_int1", "fg": [{"weight": 1, "sprite": 26325}, {"weight": 1, "sprite": 26326}, {"weight": 1, "sprite": 26327}], "rotates": false }
+      ]
+    },
+    {
+      "file": "effects_35_webs.png",
+      "//": "range 26328 to 26407",
+      "tiles": [
+        { "id": "fd_web_nostick", "fg": 26343, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 26328}, {"id": "corner", "fg": [26329, 26330, 26331, 26332]}, {"id": "t_connection", "fg": [26339, 26340, 26341, 26342]}, {"id": "edge", "fg": [26333, 26334]}, {"id": "end_piece", "fg": [26335, 26336, 26337, 26338]}, {"id": "unconnected", "fg": 26343}] },
+        { "id": "fd_web_nostick_int1", "fg": 26343, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 26328}, {"id": "corner", "fg": [26329, 26330, 26331, 26332]}, {"id": "t_connection", "fg": [26339, 26340, 26341, 26342]}, {"id": "edge", "fg": [26333, 26334]}, {"id": "end_piece", "fg": [26335, 26336, 26337, 26338]}, {"id": "unconnected", "fg": 26343}] },
+        { "id": "fd_web_nostick_int2", "fg": 26359, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 26344}, {"id": "corner", "fg": [26345, 26346, 26347, 26348]}, {"id": "t_connection", "fg": [26355, 26356, 26357, 26358]}, {"id": "edge", "fg": [26349, 26350]}, {"id": "end_piece", "fg": [26351, 26352, 26353, 26354]}, {"id": "unconnected", "fg": 26359}] },
+        { "id": "fd_void_web", "fg": 26375, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 26360}, {"id": "corner", "fg": [26361, 26362, 26363, 26364]}, {"id": "t_connection", "fg": [26371, 26372, 26373, 26374]}, {"id": "edge", "fg": [26365, 26366]}, {"id": "end_piece", "fg": [26367, 26368, 26369, 26370]}, {"id": "unconnected", "fg": 26375}] },
+        { "id": "fd_void_web_int1", "fg": 26375, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 26360}, {"id": "corner", "fg": [26361, 26362, 26363, 26364]}, {"id": "t_connection", "fg": [26371, 26372, 26373, 26374]}, {"id": "edge", "fg": [26365, 26366]}, {"id": "end_piece", "fg": [26367, 26368, 26369, 26370]}, {"id": "unconnected", "fg": 26375}] },
+        { "id": "fd_void_web_int2", "fg": 26391, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 26376}, {"id": "corner", "fg": [26377, 26378, 26379, 26380]}, {"id": "t_connection", "fg": [26387, 26388, 26389, 26390]}, {"id": "edge", "fg": [26381, 26382]}, {"id": "end_piece", "fg": [26383, 26384, 26385, 26386]}, {"id": "unconnected", "fg": 26391}] },
+        { "id": "fd_void_web_int3", "fg": 26407, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 26392}, {"id": "corner", "fg": [26393, 26394, 26395, 26396]}, {"id": "t_connection", "fg": [26403, 26404, 26405, 26406]}, {"id": "edge", "fg": [26397, 26398]}, {"id": "end_piece", "fg": [26399, 26400, 26401, 26402]}, {"id": "unconnected", "fg": 26407}] }
+      ]
+    },
+    {
+      "file": "effects_35_clouds.png",
+      "//": "range 26408 to 26455",
+      "tiles": [
+        { "id": "fd_hallucinogenic_spores", "fg": [{"weight": 11, "sprite": 26408}, {"weight": 11, "sprite": 26409}, {"weight": 11, "sprite": 26410}, {"weight": 11, "sprite": 26411}, {"weight": 11, "sprite": 26412}, {"weight": 11, "sprite": 26413}], "rotates": false, "animated": true },
+        { "id": "fd_hallucinogenic_spores_int1", "fg": [{"weight": 11, "sprite": 26408}, {"weight": 11, "sprite": 26409}, {"weight": 11, "sprite": 26410}, {"weight": 11, "sprite": 26411}, {"weight": 11, "sprite": 26412}, {"weight": 11, "sprite": 26413}], "rotates": false, "animated": true },
+        { "id": "fd_hallucinogenic_spores_int2", "fg": [{"weight": 11, "sprite": 26414}, {"weight": 11, "sprite": 26415}, {"weight": 11, "sprite": 26416}, {"weight": 11, "sprite": 26417}, {"weight": 11, "sprite": 26418}, {"weight": 11, "sprite": 26419}], "rotates": false, "animated": true },
+        { "id": "fd_hallucinogenic_spores_int3", "fg": [{"weight": 11, "sprite": 26420}, {"weight": 11, "sprite": 26421}, {"weight": 11, "sprite": 26422}, {"weight": 11, "sprite": 26423}, {"weight": 11, "sprite": 26424}, {"weight": 11, "sprite": 26425}], "rotates": false, "animated": true },
+        { "id": "fd_nm_monster_gas_1", "fg": [{"weight": 11, "sprite": 26426}, {"weight": 11, "sprite": 26427}, {"weight": 11, "sprite": 26428}, {"weight": 11, "sprite": 26429}, {"weight": 11, "sprite": 26430}, {"weight": 11, "sprite": 26431}], "rotates": false, "animated": true },
+        { "id": "fd_nm_monster_gas_1_int1", "fg": [{"weight": 11, "sprite": 26426}, {"weight": 11, "sprite": 26427}, {"weight": 11, "sprite": 26428}, {"weight": 11, "sprite": 26429}, {"weight": 11, "sprite": 26430}, {"weight": 11, "sprite": 26431}], "rotates": false, "animated": true },
+        { "id": "fd_nm_monster_gas_1_int2", "fg": [{"weight": 11, "sprite": 26432}, {"weight": 11, "sprite": 26433}, {"weight": 11, "sprite": 26434}, {"weight": 11, "sprite": 26435}, {"weight": 11, "sprite": 26436}, {"weight": 11, "sprite": 26437}], "rotates": false, "animated": true },
+        { "id": "fd_nm_monster_gas_1_int3", "fg": [{"weight": 11, "sprite": 26438}, {"weight": 11, "sprite": 26439}, {"weight": 11, "sprite": 26440}, {"weight": 11, "sprite": 26441}, {"weight": 11, "sprite": 26442}, {"weight": 11, "sprite": 26443}], "rotates": false, "animated": true },
+        { "id": "fd_tear_in_reality_temporary", "fg": [{"weight": 9, "sprite": 26444}, {"weight": 9, "sprite": 26445}, {"weight": 9, "sprite": 26446}, {"weight": 9, "sprite": 26447}, {"weight": 9, "sprite": 26448}, {"weight": 9, "sprite": 26449}], "rotates": false, "animated": true },
+        { "id": "fd_tear_in_reality_temporary_int1", "fg": [{"weight": 9, "sprite": 26444}, {"weight": 9, "sprite": 26445}, {"weight": 9, "sprite": 26446}, {"weight": 9, "sprite": 26447}, {"weight": 9, "sprite": 26448}, {"weight": 9, "sprite": 26449}], "rotates": false, "animated": true },
+        { "id": "fd_tear_in_reality_temporary_int2", "fg": [{"weight": 9, "sprite": 26450}, {"weight": 9, "sprite": 26451}, {"weight": 9, "sprite": 26452}, {"weight": 9, "sprite": 26453}, {"weight": 9, "sprite": 26454}, {"weight": 9, "sprite": 26455}], "rotates": false, "animated": true }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
