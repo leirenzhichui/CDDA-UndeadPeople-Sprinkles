@@ -39520,6 +39520,42 @@
       ]
     },
     {
+      "file": "furniture_15_normal.png",
+      "//": "range 23038 to 23051",
+      "tiles": [
+        { "id": "f_dirtmound_shallow_seed", "fg": 23038, "rotates": false },
+        { "id": "f_dirtmound_shallow_seedling", "fg": 23039, "rotates": false },
+        { "id": "f_dirtmound_shallow_mature", "fg": 23040, "rotates": false },
+        { "id": "f_dirtmound_shallow_harvest", "fg": 23041, "rotates": false },
+        { "id": "f_algae_green", "fg": 23042, "rotates": false },
+        { "id": "f_algae_red", "fg": 23043, "rotates": false },
+        { "id": "f_bladderwrack", "fg": 23044, "rotates": false },
+        { "id": "f_sea_lettuce", "fg": 23045, "rotates": false },
+        { "id": "f_sea_anemone", "fg": 23046, "rotates": false },
+        { "id": "f_sea_sponge", "fg": 23047, "rotates": false },
+        { "id": "f_alien_weed_1", "fg": 23048, "rotates": false },
+        { "id": "f_alien_weed_2", "fg": 23049, "rotates": false },
+        { "id": "f_alien_weed_3", "fg": 23050, "rotates": false },
+        { "id": "f_m224_mortar", "fg": 23051, "rotates": false }
+      ]
+    },
+    {
+      "file": "furniture_15_large.png",
+      "//": "range 23052 to 23057",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "f_dirtmound_pile_seed", "fg": 23052, "rotates": false },
+        { "id": "f_dirtmound_pile_seedling", "fg": 23053, "rotates": false },
+        { "id": "f_dirtmound_pile_mature", "fg": 23054, "rotates": false },
+        { "id": "f_dirtmound_pile_harvest", "fg": 23055, "rotates": false },
+        { "id": "f_broken_boat", "fg": 23056, "rotates": false },
+        { "id": "f_kelp_sugar", "fg": 23057, "rotates": false }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
