@@ -39771,6 +39771,48 @@
       ]
     },
     {
+      "file": "furniture_21_normal.png",
+      "//": "range 23325 to 23352",
+      "tiles": [
+        { "id": "f_chair_black", "fg": [23325, 23326, 23327, 23328], "rotates": true },
+        { "id": "f_chair_white", "fg": [23329, 23330, 23331, 23332], "rotates": true },
+        { "id": "f_chair_plywood", "fg": [23333, 23334, 23335, 23336], "rotates": true },
+        { "id": "f_chair_folding", "fg": [23337, 23338, 23339, 23340], "rotates": true },
+        { "id": "f_barstool", "fg": 23341, "rotates": false },
+        { "id": "f_cardboard_box_large_reinforced", "fg": 23342, "rotates": false },
+        { "id": "f_foot_locker_aluminum", "fg": 23343, "rotates": false },
+        { "id": "f_bullettrailer_minisofa", "fg": 23344, "rotates": false },
+        { "id": "f_bullettrailer_cabinet", "fg": 23345, "rotates": false },
+        { "id": "f_bullettrailer_sink", "fg": 23346, "rotates": false },
+        { "id": "f_bullettrailer_sign_danabakery", "fg": 23347, "rotates": false },
+        { "id": "f_bullettrailer_bed_head", "fg": 23348, "rotates": false },
+        { "id": "f_bullettrailer_bed_foot", "fg": 23349, "rotates": false },
+        { "id": "f_bullettrailer_table_top", "fg": 23350, "rotates": false },
+        { "id": "f_bullettrailer_table_middle", "fg": 23351, "rotates": false },
+        { "id": "f_bullettrailer_table_bottom", "fg": 23352, "rotates": false }
+      ]
+    },
+    {
+      "file": "furniture_21_connected.png",
+      "//": "range 23353 to 23384",
+      "tiles": [
+        { "id": "f_bench_park", "fg": 23368, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23353}, {"id": "corner", "fg": [23354, 23355, 23356, 23357]}, {"id": "t_connection", "fg": [23364, 23365, 23366, 23367]}, {"id": "edge", "fg": [23358, 23359]}, {"id": "end_piece", "fg": [23360, 23361, 23362, 23363]}, {"id": "unconnected", "fg": [23368, 23368]}] },
+        { "id": "f_bench_wooden", "fg": 23384, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23369}, {"id": "corner", "fg": [23370, 23371, 23372, 23373]}, {"id": "t_connection", "fg": [23380, 23381, 23382, 23383]}, {"id": "edge", "fg": [23374, 23375]}, {"id": "end_piece", "fg": [23376, 23377, 23378, 23379]}, {"id": "unconnected", "fg": [23384, 23384]}] }
+      ]
+    },
+    {
+      "file": "furniture_21_large.png",
+      "//": "range 23385 to 23386",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "f_bullettrailer_desk", "fg": 23385, "rotates": false },
+        { "id": "f_aluminum_stepladder", "fg": 23386, "rotates": false }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
