@@ -39849,6 +39849,42 @@
       ]
     },
     {
+      "file": "furniture_23_normal.png",
+      "//": "range 23413 to 23427",
+      "tiles": [
+        { "id": "f_beach_log", "fg": 23413, "rotates": false },
+        { "id": "f_beaver_dam", "fg": 23414, "rotates": false },
+        { "id": "f_bike_rack", "fg": 23415, "rotates": false },
+        { "id": "f_pallet_brick", "fg": 23416, "rotates": false },
+        { "id": "f_pallet_brick_adobe", "fg": 23417, "rotates": false },
+        { "id": "f_pallet_cement", "fg": 23418, "rotates": false },
+        { "id": "f_stack_plank", "fg": 23419, "rotates": false },
+        { "id": "f_plane_wreckage", "fg": 23420, "rotates": false },
+        { "id": "f_hammock", "fg": 23421, "rotates": false },
+        { "id": "f_hammock_net", "fg": 23422, "rotates": false },
+        { "id": "f_parkour_bars", "fg": 23423, "rotates": false },
+        { "id": "f_showjump", "fg": 23424, "rotates": false },
+        { "id": "f_showjump_end", "fg": 23425, "rotates": false },
+        { "id": "f_scutch_breaker", "fg": 23426, "rotates": false },
+        { "id": "f_exodii_signpost", "fg": 23427, "rotates": false }
+      ]
+    },
+    {
+      "file": "furniture_23_large.png",
+      "//": "range 23428 to 23441",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "f_compost_empty", "fg": [23428, 23429, 23430, 23431], "rotates": true },
+        { "id": "f_compost_full", "fg": [23432, 23433, 23434, 23435], "rotates": true },
+        { "id": "f_storage_tank", "fg": [23436, 23437, 23438, 23439], "rotates": true },
+        { "id": "f_room_divider", "fg": 23440, "rotates": false },
+        { "id": "f_organ", "fg": 23441, "rotates": false }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
