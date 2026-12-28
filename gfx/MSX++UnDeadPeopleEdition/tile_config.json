@@ -40021,6 +40021,48 @@
       ]
     },
     {
+      "file": "terrain_27_normal.png",
+      "//": "range 23648 to 23671",
+      "tiles": [
+        { "id": "t_vitrified_dirt", "fg": [{"weight": 1, "sprite": 23648}, {"weight": 1, "sprite": 23649}, {"weight": 1, "sprite": 23650}], "rotates": false },
+        { "id": "t_vitrified_grass", "fg": [{"weight": 1, "sprite": 23651}, {"weight": 1, "sprite": 23652}, {"weight": 1, "sprite": 23653}], "rotates": false },
+        { "id": "t_vitrified_edge", "fg": 23656, "rotates": false },
+        { "id": "t_vitrified_floor", "fg": [{"weight": 1, "sprite": 23657}, {"weight": 1, "sprite": 23658}, {"weight": 1, "sprite": 23659}], "rotates": false },
+        { "id": "t_vitrified_tile", "fg": 23660, "rotates": false },
+        { "id": "t_nether_glass_floor", "fg": [{"weight": 1, "sprite": 23661}, {"weight": 1, "sprite": 23662}], "rotates": false },
+        { "id": "t_nether_glass_floor_basalt", "fg": [{"weight": 1, "sprite": 23663}, {"weight": 1, "sprite": 23664}], "rotates": false },
+        { "id": "t_nether_glass_floor_clairvoyance", "fg": [{"weight": 1, "sprite": 23665}, {"weight": 1, "sprite": 23666}], "rotates": false },
+        { "id": "t_vitrified_bush", "fg": [{"weight": 1, "sprite": 23667}, {"weight": 1, "sprite": 23668}], "rotates": false, "bg": 23648 },
+        { "id": "t_vitrified_bars", "fg": 23669, "rotates": false, "bg": 23657 },
+        { "id": "t_vitrified_curtains", "fg": 23670, "rotates": false },
+        { "id": "t_vitrified_window_frame", "fg": 23671, "rotates": false, "bg": 23657 }
+      ]
+    },
+    {
+      "file": "terrain_27_links.png",
+      "//": "range 23672 to 23751",
+      "tiles": [
+        { "id": "t_vitrified_wall", "fg": 23687, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23672}, {"id": "corner", "fg": [23673, 23674, 23675, 23676]}, {"id": "t_connection", "fg": [23683, 23684, 23685, 23686]}, {"id": "edge", "fg": [23677, 23678]}, {"id": "end_piece", "fg": [23679, 23680, 23681, 23682]}, {"id": "unconnected", "fg": 23687}] },
+        { "id": "t_vitrified_wall_glass", "fg": 23703, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23688, "bg": 23660}, {"id": "corner", "fg": [23689, 23690, 23691, 23692], "bg": 23660}, {"id": "t_connection", "fg": [23699, 23700, 23701, 23702], "bg": 23660}, {"id": "edge", "fg": [23693, 23694], "bg": 23660}, {"id": "end_piece", "fg": [23695, 23696, 23697, 23698], "bg": 23660}, {"id": "unconnected", "fg": 23703, "bg": 23660}], "bg": 23660 },
+        { "id": "t_nether_glass_wall", "fg": 23719, "rotates": true, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23704}, {"id": "corner", "fg": [23705, 23706, 23707, 23708]}, {"id": "t_connection", "fg": [23715, 23716, 23717, 23718]}, {"id": "edge", "fg": [23709, 23710]}, {"id": "end_piece", "fg": [23711, 23712, 23713, 23714]}, {"id": "unconnected", "fg": 23719}] },
+        { "id": "t_vitrified_fence_barbed", "fg": 23735, "rotates": true, "multitile": true, "additional_tiles": [{"id": "center", "fg": 23720, "bg": 23648}, {"id": "corner", "fg": [23721, 23722, 23723, 23724], "bg": 23648}, {"id": "t_connection", "fg": [23731, 23732, 23733, 23734], "bg": 23648}, {"id": "edge", "fg": [23725, 23726], "bg": 23648}, {"id": "end_piece", "fg": [23727, 23728, 23729, 23730], "bg": 23648}, {"id": "unconnected", "fg": 23735, "bg": 23648}], "bg": 23648 },
+        { "id": "t_vitrified_sand", "fg": 23751, "rotates": false, "multitile": true, "additional_tiles": [{"id": "center", "fg": [{"weight": 1, "sprite": 23736}, {"weight": 1, "sprite": 23654}, {"weight": 1, "sprite": 23655}], "bg": 23648}, {"id": "corner", "fg": [23737, 23738, 23739, 23740], "bg": 23648}, {"id": "t_connection", "fg": [23747, 23748, 23749, 23750], "bg": 23648}, {"id": "edge", "fg": [23741, 23742], "bg": 23648}, {"id": "end_piece", "fg": [23743, 23744, 23745, 23746], "bg": 23648}, {"id": "unconnected", "fg": 23751, "bg": 23648}], "bg": 23648 }
+      ]
+    },
+    {
+      "file": "terrain_27_large.png",
+      "//": "range 23752 to 23756",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "t_vitrified_column", "fg": 23752, "rotates": false },
+        { "id": "t_vitrified_stairs_down", "fg": [{"weight": 25, "sprite": 23753}, {"weight": 25, "sprite": 23754}], "rotates": false, "animated": true },
+        { "id": "t_vitrified_stairs_up", "fg": [{"weight": 25, "sprite": 23755}, {"weight": 25, "sprite": 23756}], "rotates": false, "animated": true }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
