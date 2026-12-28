@@ -39556,6 +39556,42 @@
       ]
     },
     {
+      "file": "furniture_16_normal.png",
+      "//": "range 23058 to 23073",
+      "tiles": [
+        { "id": "f_adobe_stack_short", "fg": 23058, "rotates": false },
+        { "id": "f_adobe_stack_mid", "fg": 23059, "rotates": false },
+        { "id": "f_rebar_stack_short", "fg": 23060, "rotates": false },
+        { "id": "f_rebar_stack_mid", "fg": 23061, "rotates": false },
+        { "id": "f_clay_mound_short", "fg": 23062, "rotates": false },
+        { "id": "f_clay_mound_mid", "fg": 23063, "rotates": false },
+        { "id": "f_pebble_mound_short", "fg": 23064, "rotates": false },
+        { "id": "f_pebble_mound_mid", "fg": 23065, "rotates": false },
+        { "id": "f_glass_mound_short", "fg": 23066, "rotates": false },
+        { "id": "f_glass_mound_mid", "fg": 23067, "rotates": false },
+        { "id": "f_vitrified_box", "fg": 23068, "rotates": false },
+        { "id": "f_vitrified_doll", "fg": 23069, "rotates": false },
+        { "id": "f_vitrified_mailbox", "fg": [23070, 23071, 23072, 23073], "rotates": true }
+      ]
+    },
+    {
+      "file": "furniture_16_large.png",
+      "//": "range 23074 to 23080",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "f_adobe_stack_tall", "fg": 23074, "rotates": false },
+        { "id": "f_rebar_stack_tall", "fg": 23075, "rotates": false },
+        { "id": "f_clay_mound_tall", "fg": 23076, "rotates": false },
+        { "id": "f_pebble_mound_tall", "fg": 23077, "rotates": false },
+        { "id": "f_glass_mound_tall", "fg": 23078, "rotates": false },
+        { "id": "f_vitrified_shower", "fg": 23079, "rotates": false },
+        { "id": "f_vitrified_toilet", "fg": 23080, "rotates": false }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
