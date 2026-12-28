@@ -39448,6 +39448,42 @@
       ]
     },
     {
+      "file": "furniture_13_normal.png",
+      "//": "range 22992 to 23015",
+      "tiles": [
+        { "id": "f_vitrified_armchair", "fg": [22992, 22993, 22994, 22995], "rotates": true },
+        { "id": "f_vitrified_chair", "fg": [22996, 22997, 22998, 22999], "rotates": true },
+        { "id": "f_vitrified_floor_lamp", "fg": 23000, "rotates": false },
+        { "id": "f_vitrified_bookcase", "fg": 23001, "rotates": false },
+        { "id": "f_vitrified_bookcase_talker", "fg": 23002, "rotates": false },
+        { "id": "f_vitrified_dresser", "fg": 23003, "rotates": false },
+        { "id": "f_vitrified_cupboard", "fg": 23004, "rotates": false },
+        { "id": "f_vitrified_locker", "fg": 23005, "rotates": false },
+        { "id": "f_vitrified_rack", "fg": 23006, "rotates": false },
+        { "id": "f_vitrified_planter", "fg": 23007, "rotates": false },
+        { "id": "f_vitrified_birdbath", "fg": 23008, "rotates": false },
+        { "id": "f_vitrified_fireplace", "fg": 23009, "rotates": false },
+        { "id": "f_vitrified_oven", "fg": 23010, "rotates": false },
+        { "id": "f_vitrified_dishwasher", "fg": 23011, "rotates": false },
+        { "id": "f_vitrified_dryer", "fg": 23012, "rotates": false },
+        { "id": "f_vitrified_washer", "fg": 23013, "rotates": false },
+        { "id": "f_vitrified_sink", "fg": 23014, "rotates": false },
+        { "id": "f_vitrified_water_heater", "fg": 23015, "rotates": false }
+      ]
+    },
+    {
+      "file": "furniture_13_large.png",
+      "//": "range 23016 to 23017",
+      "sprite_width": 64,
+      "sprite_height": 80,
+      "sprite_offset_x": -16,
+      "sprite_offset_y": -48,
+      "tiles": [
+        { "id": "f_vitrified_firering", "fg": 23016, "rotates": false },
+        { "id": "f_vitrified_fridge", "fg": 23017, "rotates": false }
+      ]
+    },
+    {
       "file": "fallback.png",
       "tiles": [  ],
       "ascii": [
